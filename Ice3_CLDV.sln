@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ice3_CLDV", "Ice3_CLDV.csproj", "{1DC82970-312C-4042-8A44-55B57AE6979B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1DC82970-312C-4042-8A44-55B57AE6979B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1DC82970-312C-4042-8A44-55B57AE6979B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1DC82970-312C-4042-8A44-55B57AE6979B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1DC82970-312C-4042-8A44-55B57AE6979B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0374948B-E375-426D-B99E-89EBD26DDF1A}
+	EndGlobalSection
+EndGlobal
